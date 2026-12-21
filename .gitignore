@@ -1,0 +1,13 @@
+.env
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+storage/resumes/*.pdf
+.streamlit/secrets.toml
+.pytest_cache/
+.venv/
+storage/resumes/*.pdf
+frontend/node_modules/
+frontend/dist/
